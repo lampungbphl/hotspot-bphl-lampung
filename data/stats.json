@@ -1,18 +1,8 @@
 {
-  "last_updated": "2026-12-05T21:27:24.019830+00:00",
-  "total_hotspot": 10,
-  "per_kph": {
-    "Luar KPH": 9,
-    "KPH Batu Tegi": 1
-  },
-  "per_pbph": {
-    "Luar PBPH": 10
-  },
-  "per_fungsi_kawasan": {
-    "Areal Penggunaan Lain": 9,
-    "Hutan Lindung": 1
-  },
-  "per_confidence": {
-    "medium": 10
-  }
+  "last_updated": "2026-12-06T02:41:15.580012+00:00",
+  "total_hotspot": 0,
+  "per_kph": {},
+  "per_pbph": {},
+  "per_fungsi_kawasan": {},
+  "per_confidence": {}
 }
