@@ -1,18 +1,8 @@
 {
-  "last_updated": "2026-12-08T20:55:26.622861+00:00",
-  "total_hotspot": 4,
-  "per_kph": {
-    "KPH Bukit Punggur": 2,
-    "Luar KPH": 2
-  },
-  "per_pbph": {
-    "Luar PBPH": 4
-  },
-  "per_fungsi_kawasan": {
-    "Hutan Produksi Tetap": 2,
-    "Areal Penggunaan Lain": 2
-  },
-  "per_confidence": {
-    "medium": 4
-  }
+  "last_updated": "2026-12-09T05:21:16.902336+00:00",
+  "total_hotspot": 0,
+  "per_kph": {},
+  "per_pbph": {},
+  "per_fungsi_kawasan": {},
+  "per_confidence": {}
 }
