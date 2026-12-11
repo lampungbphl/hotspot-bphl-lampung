@@ -1,16 +1,8 @@
 {
-  "last_updated": "2026-12-10T08:18:38.664549+00:00",
-  "total_hotspot": 2,
-  "per_kph": {
-    "Luar KPH": 2
-  },
-  "per_pbph": {
-    "Luar PBPH": 2
-  },
-  "per_fungsi_kawasan": {
-    "Areal Penggunaan Lain": 2
-  },
-  "per_confidence": {
-    "medium": 2
-  }
+  "last_updated": "2026-12-11T01:42:01.292632+00:00",
+  "total_hotspot": 0,
+  "per_kph": {},
+  "per_pbph": {},
+  "per_fungsi_kawasan": {},
+  "per_confidence": {}
 }
