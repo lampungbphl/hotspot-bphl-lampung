@@ -1,17 +1,8 @@
 {
-  "last_updated": "2026-12-11T17:10:46.515774+00:00",
-  "total_hotspot": 10,
-  "per_kph": {
-    "Luar KPH": 10
-  },
-  "per_pbph": {
-    "Luar PBPH": 10
-  },
-  "per_fungsi_kawasan": {
-    "Areal Penggunaan Lain": 6,
-    "Cagar Alam": 4
-  },
-  "per_confidence": {
-    "medium": 10
-  }
+  "last_updated": "2026-12-13T00:38:33.383767+00:00",
+  "total_hotspot": 0,
+  "per_kph": {},
+  "per_pbph": {},
+  "per_fungsi_kawasan": {},
+  "per_confidence": {}
 }
