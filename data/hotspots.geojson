@@ -1,1 +1,1 @@
-{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [102.92847, -4.22114]}, "properties": {"acq_date": "2026-12-24", "acq_time": "728", "satellite": "N20", "instrument": "VIIRS", "confidence": "medium", "frp": "2.38", "daynight": "D", "provinsi": "Bengkulu", "kph": "Luar KPH", "pbph": "Luar PBPH", "fungsi_kawasan": "Areal Penggunaan Lain"}}]}
+{"type": "FeatureCollection", "features": []}
